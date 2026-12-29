@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<!-- Developed by Anuz Yadav, https://www.instagram.com/anuzz_yadu -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Tala: what is your password made of?</title>
+<meta name="description" content="See a password the way a guesser sees it: names, years, keyboard walks and swapped letters.">
+<meta name="author" content="Anuz Yadav">
+<meta property="og:title" content="Tala: what is your password made of?">
+<meta property="og:image" content="https://anuzyadav.github.io/tala/preview.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231b568f'/%3E%3Cpath d='M10 15v-4a6 6 0 0112 0v4' fill='none' stroke='%23fff' stroke-width='3'/%3E%3Cpath d='M7 15h18v12H7z' fill='%23f0b429'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Tala <span lang="ne">ताला</span></h1>
+  <p>Every password is a key. See what yours is made of, the way a guesser sees it.</p>
+</header>
+<main>
+  <form id="ask">
+    <label for="password">Try a password</label>
+    <div><input id="password" type="text" spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off"><button id="hide" type="button">Hide</button></div>
+    <p>Use one like yours, not a real one. This page sends nothing anywhere and saves nothing.</p>
+  </form>
+  <section id="show">
+    <h2 id="verdict" aria-live="polite"></h2>
+    <div id="key" tabindex="0" role="img" aria-label="A key with one tooth for each part of the password"></div>
+    <ul id="parts"></ul>
+  </section>
+  <section>
+    <h2>Time to guess it</h2>
+    <table>
+      <tbody id="times"></tbody>
+    </table>
+    <p class="small">These are averages for a guesser who tries the likeliest passwords first. They are estimates, not promises.</p>
+  </section>
+  <section id="better">
+    <h2>A better key</h2>
+    <p>Five random words beat clever symbols, and you can remember them.</p>
+    <p id="phrase"></p>
+    <div><button id="make" type="button">Make another</button><button id="try" type="button">Test it above</button></div>
+    <p class="small">Use a different one for every account, let a password manager remember them, and turn on two-step sign-in.</p>
+  </section>
+</main>
+<footer>Developed by <a href="https://www.instagram.com/anuzz_yadu/" rel="noopener">Anuz Yadav</a></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

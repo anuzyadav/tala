@@ -1,0 +1,9 @@
+{
+  "name": "tala",
+  "version": "1.0.0",
+  "description": "Shows what a password is made of and how hard it is to guess",
+  "author": "Anuz Yadav (https://www.instagram.com/anuzz_yadu)",
+  "license": "MIT",
+  "type": "module",
+  "scripts": { "test": "node --test test.mjs", "start": "python3 -m http.server 8000" }
+}
